@@ -1,0 +1,17 @@
+{
+  "domain": "meater_local",
+  "name": "MEATER (local Bluetooth)",
+  "bluetooth": [
+    {"local_name": "MEATER*", "connectable": true},
+    {"service_uuid": "a75cc7fc-c956-488f-ac2a-2dbc08b63a04", "connectable": true}
+  ],
+  "codeowners": ["@Jameshooper"],
+  "config_flow": true,
+  "dependencies": ["bluetooth_adapters"],
+  "documentation": "https://github.com/Jameshooper/meater_local",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/Jameshooper/meater_local/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

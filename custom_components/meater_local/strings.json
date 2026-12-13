@@ -1,0 +1,14 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Enter the Bluetooth address of your MEATER probe. Take it out of its charger first.",
+        "data": {"address": "Bluetooth address"}
+      },
+      "bluetooth_confirm": {
+        "description": "Set up the MEATER probe {name}?"
+      }
+    },
+    "abort": {"already_configured": "This probe is already set up."}
+  }
+}
