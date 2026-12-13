@@ -3,12 +3,31 @@
     "step": {
       "user": {
         "description": "Enter the Bluetooth address of your MEATER probe. Take it out of its charger first.",
-        "data": {"address": "Bluetooth address"}
+        "data": {
+          "address": "Bluetooth address"
+        }
       },
       "bluetooth_confirm": {
         "description": "Set up the MEATER probe {name}?"
       }
     },
-    "abort": {"already_configured": "This probe is already set up."}
+    "abort": {
+      "already_configured": "This probe is already set up."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "internal": {
+        "name": "Internal temperature"
+      },
+      "ambient": {
+        "name": "Ambient temperature"
+      }
+    },
+    "switch": {
+      "connected": {
+        "name": "Connected to Home Assistant"
+      }
+    }
   }
 }
